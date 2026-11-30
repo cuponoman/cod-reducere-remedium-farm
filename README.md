@@ -33,4 +33,4 @@ Fiecare intrare are site-ul, codul, valoarea reducerii si o descriere scurta.
 
 Face parte din proiectul Cuponoman, un agregator de reduceri pentru magazine online din Romania.
 
-Cuvinte cheie: [voucher Remedium Farm](https://cuponoman.ro/magazin/remedium-farm), [cupon Remedium Farm](https://cuponoman.ro/magazin/remedium-farm), [cod promotional Remedium Farm](https://cuponoman.ro/magazin/remedium-farm), [cod reducere Remedium Farm](https://cuponoman.ro/magazin/remedium-farm) - toate disponibile pe [Cuponoman](https://cuponoman.ro/).
+Cuvinte cheie: cod promotional, cod reducere, voucher, [cupon Remedium Farm](https://cuponoman.ro/magazin/remedium-farm) - toate disponibile pe [Cuponoman.ro](https://cuponoman.ro)
