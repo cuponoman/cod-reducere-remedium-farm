@@ -1,0 +1,25 @@
+{
+  "name": "cod-reducere-remedium-farm",
+  "version": "1.0.0",
+  "description": "O colectie de coduri de reducere Remedium Farm",
+  "main": "index.js",
+  "scripts": {
+    "test": "node index.js"
+  },
+  "keywords": [
+    "cod reducere",
+    "voucher",
+    "cupon",
+    "cod promotional",
+    "remedium-farm",
+    "reduceri",
+    "Cuponoman"
+  ],
+  "author": "Cuponoman",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cuponoman/cod-reducere-remedium-farm.git"
+  },
+  "homepage": "https://cuponoman.ro/magazin/remedium-farm"
+}
